@@ -1,0 +1,8 @@
+read_verilog ssm_mac.v exact_mac.v
+
+synth -top exact_mac -flatten
+abc -g cmos2
+opt_clean
+tee -o exact.stat.txt stat
+tee -o exact.cmos.txt stat -tech cmos
+tee -o exact.ltp.txt ltp -noff

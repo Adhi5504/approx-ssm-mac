@@ -1,0 +1,19 @@
+
+7. Printing statistics.
+
+=== ssm_mac ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      474 wires
+      526 wire bits
+        7 public wires
+       40 public wire bits
+        7 ports
+       40 port bits
+      506 cells
+       20   $_DFFE_PN0P_
+      203   $_NAND_
+      209   $_NOR_
+       74   $_NOT_
+

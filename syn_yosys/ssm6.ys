@@ -1,0 +1,8 @@
+read_verilog ssm_mac.v exact_mac.v
+chparam -set M 6 ssm_mac;
+synth -top ssm_mac -flatten
+abc -g cmos2
+opt_clean
+tee -o ssm6.stat.txt stat
+tee -o ssm6.cmos.txt stat -tech cmos
+tee -o ssm6.ltp.txt ltp -noff
